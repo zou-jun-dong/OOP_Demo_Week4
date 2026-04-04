@@ -44,4 +44,17 @@ public class Animal {
     {
         this.color=color;
     }
+    public void play(){
+        System.out.println(this.name+"正在玩");
+
+    }
+    public void play(String toy){
+        System.out.println(this.name+"正在玩"+toy);
+
+    }
+    public void play(String toy,int times){
+        for (int i=0;i<times;i++){
+            System.out.println(this.name+"正在玩"+toy+"，第"+(i+1)+"次");
+        }
+    }
 }

@@ -24,5 +24,11 @@ public class Dog extends Animal{
     {
         this.breed=breed;
     }
+    @Override
+    public void eat()
+    {
+        System.out.println(super.getName()+"(一只"+this.breed+")正在吃骨头");
+    }
+
 
 }

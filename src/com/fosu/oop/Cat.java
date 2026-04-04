@@ -23,4 +23,9 @@ public class Cat extends Animal{
     {
         this.hairType=hairType;
     }
+    @Override
+    public void sleep()
+    {
+        System.out.println(super.getName()+"(一只"+this.hairType+"猫)正在晒太阳睡觉");
+    }
 }
